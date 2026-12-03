@@ -1,0 +1,8 @@
+/*
+ * app.css — Estilos propios. Bootstrap hace el 95 %; aquí solo ajustes.
+ * Regla: nada de estilos dentro del HTML (style="..."), así la CSP es estricta.
+ */
+
+.list-group-item form {
+    margin: 0;
+}
